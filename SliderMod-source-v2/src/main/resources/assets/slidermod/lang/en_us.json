@@ -1,0 +1,7 @@
+{
+  "key.category.slidermod.main": "Slider",
+  "key.slidermod.slide": "Knee slide (hold)",
+  "key.slidermod.orbit": "Toggle camera orbit",
+  "message.slidermod.orbit_on": "Camera orbit: on",
+  "message.slidermod.orbit_off": "Camera orbit: off"
+}

@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.edw1nn1.slider.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AvatarAccessor",
+    "AvatarRendererMixin",
+    "CameraMixin",
+    "KeyboardInputMixin",
+    "MouseHandlerMixin",
+    "OptionsMixin",
+    "PlayerModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
